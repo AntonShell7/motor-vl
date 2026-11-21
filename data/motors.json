@@ -3584,96 +3584,6 @@
     ]
   },
   {
-    "id": "m1792150796",
-    "brand": "yamaha",
-    "brandLabel": "Yamaha",
-    "title": "Yamaha F25, нога S, гидравлика, румпель (1040854)",
-    "price": 320000,
-    "img": "/media/motors/m1792150796/photo4.jpg",
-    "photos": [
-      "/media/motors/m1792150796/photo1.jpg",
-      "/media/motors/m1792150796/photo2.jpg",
-      "/media/motors/m1792150796/photo3.jpg",
-      "/media/motors/m1792150796/photo4.jpg",
-      "/media/motors/m1792150796/photo5.jpg",
-      "/media/motors/m1792150796/photo6.jpg"
-    ],
-    "videos": [
-      {
-        "label": "Запуск двигателя.mp4",
-        "url": "/media/motors/m1792150396166/video/v20261016_7b79f6c1.mp4",
-        "poster": "/media/motors/m1792150396166/video/poster/v20261016_7b79f6c1.jpg",
-        "duration": 56
-      },
-      {
-        "label": "Давление масла.mp4",
-        "url": "/media/motors/m1792150396166/video/v20261016_a9203a59.mp4",
-        "poster": "/media/motors/m1792150396166/video/poster/v20261016_a9203a59.jpg",
-        "duration": 163
-      },
-      {
-        "label": "Компрессия 1 цилиндр.mp4",
-        "url": "/media/motors/m1792150396166/video/v20261016_fc439cc1.mp4",
-        "poster": "/media/motors/m1792150396166/video/poster/v20261016_fc439cc1.jpg",
-        "duration": 24
-      },
-      {
-        "label": "Компрессия 2 цилиндр.mp4",
-        "url": "/media/motors/m1792150396166/video/v20261016_40b29efa.mp4",
-        "poster": "/media/motors/m1792150396166/video/poster/v20261016_40b29efa.jpg",
-        "duration": 25
-      },
-      {
-        "label": "Проверка гидроподъема.mp4",
-        "url": "/media/motors/m1792150396166/video/v20261016_fd02c014.mp4",
-        "poster": "/media/motors/m1792150396166/video/poster/v20261016_fd02c014.jpg",
-        "duration": 52
-      }
-    ],
-    "specs": [
-      [
-        "Год",
-        "2021"
-      ],
-      [
-        "Состояние",
-        "б/у"
-      ],
-      [
-        "Тактность",
-        "4-тактный"
-      ],
-      [
-        "Длина ноги",
-        "S (381 мм)"
-      ],
-      [
-        "Подъем",
-        "гидравлический"
-      ],
-      [
-        "Компрессия",
-        "15/15"
-      ],
-      [
-        "Наработка",
-        ""
-      ],
-      [
-        "Управление",
-        "румпельное"
-      ],
-      [
-        "Комплект",
-        ""
-      ],
-      [
-        "Возможность увеличения мощности",
-        ""
-      ]
-    ]
-  },
-  {
     "id": "m1787466905",
     "brand": "yamaha",
     "brandLabel": "Yamaha",
@@ -4267,6 +4177,103 @@
       [
         "Комплект",
         ""
+      ],
+      [
+        "Возможность увеличения мощности",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "m1795149722",
+    "brand": "honda",
+    "brandLabel": "Honda",
+    "title": "Honda BF50 (S), гидроподъем, пульт управления (3400447)",
+    "price": 350000,
+    "img": "/media/motors/m1795149722/photo1.jpg",
+    "photos": [
+      "/media/motors/m1795149722/photo1.jpg",
+      "/media/motors/m1795149722/photo2.jpg",
+      "/media/motors/m1795149722/photo3.jpg",
+      "/media/motors/m1795149722/photo4.jpg",
+      "/media/motors/m1795149722/photo5.jpg",
+      "/media/motors/m1795149722/photo6.jpg",
+      "/media/motors/m1795149722/photo7.jpg"
+    ],
+    "videos": [
+      {
+        "label": "Запуск двигателя.mp4",
+        "url": "/media/motors/m1795149675906/video/v20261120_8e8fb48c.mp4",
+        "poster": "",
+        "duration": 129
+      },
+      {
+        "label": "Компрессия 1 цилиндр.mp4",
+        "url": "/media/motors/m1795149675906/video/v20261120_57a49e49.mp4",
+        "poster": "",
+        "duration": 31
+      },
+      {
+        "label": "Компрессия 2 цилиндр.mp4",
+        "url": "/media/motors/m1795149675906/video/v20261120_7621abc1.mp4",
+        "poster": "",
+        "duration": 32
+      },
+      {
+        "label": "Компрессия 3 цилиндр.mp4",
+        "url": "/media/motors/m1795149675906/video/v20261120_a4536859.mp4",
+        "poster": "",
+        "duration": 30
+      },
+      {
+        "label": "Давление масла.mp4",
+        "url": "/media/motors/m1795149675906/video/v20261120_fb7bb736.mp4",
+        "poster": "",
+        "duration": 59
+      },
+      {
+        "label": "Проверка гидроподъема.mp4",
+        "url": "/media/motors/m1795149675906/video/v20261120_77370f39.mp4",
+        "poster": "",
+        "duration": 58
+      }
+    ],
+    "specs": [
+      [
+        "Год",
+        "2006"
+      ],
+      [
+        "Состояние",
+        "б/у"
+      ],
+      [
+        "Тактность",
+        "4-тактный"
+      ],
+      [
+        "Длина ноги",
+        "S (381 мм)"
+      ],
+      [
+        "Подъем",
+        "гидравлический"
+      ],
+      [
+        "Компрессия",
+        ""
+      ],
+      [
+        "Наработка",
+        ""
+      ],
+      [
+        "Управление",
+        "дистанционное"
+      ],
+      [
+        "Комплект",
+        "машинка управления"
       ],
       [
         "Возможность увеличения мощности",
