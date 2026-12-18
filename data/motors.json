@@ -4087,5 +4087,101 @@
         ""
       ]
     ]
+  },
+  {
+    "id": "m1797503923",
+    "brand": "yamaha",
+    "brandLabel": "Yamaha",
+    "title": "Yamaha F40 (S), гидроподъем, пульт управления (1040165)",
+    "price": 350000,
+    "img": "/media/motors/m1797503923/photo1.jpg",
+    "photos": [
+      "/media/motors/m1797503923/photo1.jpg",
+      "/media/motors/m1797503923/photo2.jpg",
+      "/media/motors/m1797503923/photo3.jpg",
+      "/media/motors/m1797503923/photo4.jpg",
+      "/media/motors/m1797503923/photo5.jpg",
+      "/media/motors/m1797503923/photo6.jpg"
+    ],
+    "videos": [
+      {
+        "label": "Давление масла.mp4",
+        "url": "/media/motors/m1797503624768/video/v20261217_c1bc92fb.mp4",
+        "poster": "",
+        "duration": 62
+      },
+      {
+        "label": "Запуск двигателя.mp4",
+        "url": "/media/motors/m1797503624768/video/v20261217_c2382521.mp4",
+        "poster": "",
+        "duration": 180
+      },
+      {
+        "label": "Компрессия 1 цилиндр.mp4",
+        "url": "/media/motors/m1797503624768/video/v20261217_8d515447.mp4",
+        "poster": "",
+        "duration": 50
+      },
+      {
+        "label": "Компрессия 2 цилиндр.mp4",
+        "url": "/media/motors/m1797503624768/video/v20261217_e98c940d.mp4",
+        "poster": "",
+        "duration": 32
+      },
+      {
+        "label": "Компрессия 3 цилиндр.mp4",
+        "url": "/media/motors/m1797503624768/video/v20261217_9fb0946f.mp4",
+        "poster": "",
+        "duration": 35
+      },
+      {
+        "label": "Проверка гидроподъема.mp4",
+        "url": "/media/motors/m1797503624768/video/v20261217_b5627377.mp4",
+        "poster": "",
+        "duration": 52
+      }
+    ],
+    "specs": [
+      [
+        "Год",
+        "2008"
+      ],
+      [
+        "Состояние",
+        "б/у"
+      ],
+      [
+        "Тактность",
+        "4-тактный"
+      ],
+      [
+        "Длина ноги",
+        "S (381 мм)"
+      ],
+      [
+        "Подъем",
+        "гидравлический"
+      ],
+      [
+        "Компрессия",
+        "15/15/15"
+      ],
+      [
+        "Наработка",
+        ""
+      ],
+      [
+        "Управление",
+        "дистанционное"
+      ],
+      [
+        "Комплект",
+        "машинка управления"
+      ],
+      [
+        "Возможность увеличения мощности",
+        ""
+      ]
+    ]
   }
 ]
