@@ -4183,5 +4183,102 @@
         ""
       ]
     ]
+  },
+  {
+    "id": "m1797590164",
+    "brand": "yamaha",
+    "brandLabel": "Yamaha",
+    "title": "Yamaha F40 EFI (S), гидроподъем, пульт управления (1002369)",
+    "price": 490000,
+    "img": "/media/motors/m1797590164/photo1.jpg",
+    "photos": [
+      "/media/motors/m1797590164/photo1.jpg",
+      "/media/motors/m1797590164/photo2.jpg",
+      "/media/motors/m1797590164/photo3.jpg",
+      "/media/motors/m1797590164/photo4.jpg",
+      "/media/motors/m1797590164/photo5.jpg",
+      "/media/motors/m1797590164/photo6.jpg",
+      "/media/motors/m1797590164/photo7.jpg"
+    ],
+    "videos": [
+      {
+        "label": "Запуск двигателя.mp4",
+        "url": "/media/motors/m1797588938583/video/v20261218_bc7a5bcc.mp4",
+        "poster": "",
+        "duration": 169
+      },
+      {
+        "label": "Компрессия 1 цилиндр.mp4",
+        "url": "/media/motors/m1797588938583/video/v20261218_fea4eeb2.mp4",
+        "poster": "",
+        "duration": 28
+      },
+      {
+        "label": "Компрессия 2 цилиндр.mp4",
+        "url": "/media/motors/m1797588938583/video/v20261218_edcfbc55.mp4",
+        "poster": "",
+        "duration": 26
+      },
+      {
+        "label": "Компрессия 3 цилиндр.mp4",
+        "url": "/media/motors/m1797588938583/video/v20261218_7c5a4eb7.mp4",
+        "poster": "",
+        "duration": 29
+      },
+      {
+        "label": "Компьютерная диагностика.mp4",
+        "url": "/media/motors/m1797588938583/video/v20261218_b7688110.mp4",
+        "poster": "",
+        "duration": 127
+      },
+      {
+        "label": "Проверка гидроподъема.mp4",
+        "url": "/media/motors/m1797588938583/video/v20261218_5cb147bc.mp4",
+        "poster": "",
+        "duration": 43
+      }
+    ],
+    "specs": [
+      [
+        "Год",
+        "2019"
+      ],
+      [
+        "Состояние",
+        "б/у"
+      ],
+      [
+        "Тактность",
+        "4-тактный"
+      ],
+      [
+        "Длина ноги",
+        "S (381 мм)"
+      ],
+      [
+        "Подъем",
+        "гидравлический"
+      ],
+      [
+        "Компрессия",
+        "15/15/15"
+      ],
+      [
+        "Наработка",
+        "415 м/час"
+      ],
+      [
+        "Управление",
+        "дистанционное"
+      ],
+      [
+        "Комплект",
+        "машинка управления"
+      ],
+      [
+        "Возможность увеличения мощности",
+        ""
+      ]
+    ]
   }
 ]
