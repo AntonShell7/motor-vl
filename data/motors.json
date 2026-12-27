@@ -433,109 +433,6 @@
     "id": "m89"
   },
   {
-    "id": "m88",
-    "brand": "yamaha",
-    "brandLabel": "Yamaha",
-    "title": "Yamaha F90 EFI (L), гидравлика (1050195)",
-    "price": 490000,
-    "img": "/media/88/images/thumb/8IZE9Pej.jpeg",
-    "photos": [
-      "/media/88/images/thumb/8IZE9Pej.jpeg",
-      "/media/88/images/thumb/dHVNa575.jpeg",
-      "/media/88/images/thumb/oRgC37Mn.jpeg",
-      "/media/88/images/thumb/Z8f-MiQf.jpeg",
-      "/media/88/images/thumb/LsAzkI5g.jpeg",
-      "/media/88/images/thumb/W8o2zAeg.jpeg",
-      "/media/motors/m88/photo1.webp"
-    ],
-    "videos": [
-      {
-        "label": "Запуск двигателя",
-        "url": "/media/88/video/LPnAxlar.mp4",
-        "poster": "",
-        "duration": 0
-      },
-      {
-        "label": "Компрессия 1 цилиндр",
-        "url": "/media/88/video/K8ANTYPt.mp4",
-        "poster": "",
-        "duration": 0
-      },
-      {
-        "label": "Компрессия 2 цилиндр",
-        "url": "/media/88/video/gJ9CdV3W.mp4",
-        "poster": "",
-        "duration": 0
-      },
-      {
-        "label": "Компрессия 3 цилиндр",
-        "url": "/media/88/video/KW_ZV3Jz.mp4",
-        "poster": "",
-        "duration": 0
-      },
-      {
-        "label": "Компрессия 4 цилиндр",
-        "url": "/media/88/video/F3F_b2Oi.mp4",
-        "poster": "",
-        "duration": 0
-      },
-      {
-        "label": "Давление масла",
-        "url": "/media/88/video/_g8kGYln.mp4",
-        "poster": "",
-        "duration": 0
-      },
-      {
-        "label": "Проверка гидроподъема",
-        "url": "/media/88/video/111SvPI_.mp4",
-        "poster": "",
-        "duration": 0
-      }
-    ],
-    "specs": [
-      [
-        "Год",
-        "2011"
-      ],
-      [
-        "Состояние",
-        "б/у"
-      ],
-      [
-        "Тактность",
-        "4-тактный"
-      ],
-      [
-        "Длина ноги",
-        "L (508 мм)"
-      ],
-      [
-        "Подъем",
-        "гидравлический"
-      ],
-      [
-        "Компрессия",
-        "16/16/16/16"
-      ],
-      [
-        "Наработка",
-        "675 м/час"
-      ],
-      [
-        "Управление",
-        "дистанционное"
-      ],
-      [
-        "Комплект",
-        ""
-      ],
-      [
-        "Возможность увеличения мощности",
-        ""
-      ]
-    ]
-  },
-  {
     "brand": "yamaha",
     "brandLabel": "Yamaha",
     "title": "Yamaha F115 (X), гидравлика, пульт управления (1114470)",
@@ -4266,6 +4163,102 @@
       [
         "Наработка",
         "415 м/час"
+      ],
+      [
+        "Управление",
+        "дистанционное"
+      ],
+      [
+        "Комплект",
+        "машинка управления"
+      ],
+      [
+        "Возможность увеличения мощности",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "m1798290371",
+    "brand": "yamaha",
+    "brandLabel": "Yamaha",
+    "title": "Yamaha F30 (S), гидроподъем, пульт управления (1042524)",
+    "price": 320000,
+    "img": "/media/motors/m1798290371/photo1.jpg",
+    "photos": [
+      "/media/motors/m1798290371/photo1.jpg",
+      "/media/motors/m1798290371/photo2.jpg",
+      "/media/motors/m1798290371/photo3.jpg",
+      "/media/motors/m1798290371/photo4.jpg",
+      "/media/motors/m1798290371/photo5.jpg",
+      "/media/motors/m1798290371/photo6.jpg"
+    ],
+    "videos": [
+      {
+        "label": "Запуск двигателя.mp4",
+        "url": "/media/motors/m1798289858726/video/v20261226_051d67e1.mp4",
+        "poster": "",
+        "duration": 149
+      },
+      {
+        "label": "Давление масла.mp4",
+        "url": "/media/motors/m1798289858726/video/v20261226_55206315.mp4",
+        "poster": "",
+        "duration": 65
+      },
+      {
+        "label": "Компрессия 1 цилиндр.mp4",
+        "url": "/media/motors/m1798289858726/video/v20261226_6ab4469c.mp4",
+        "poster": "",
+        "duration": 34
+      },
+      {
+        "label": "Компрессия 2 цилиндр.mp4",
+        "url": "/media/motors/m1798289858726/video/v20261226_3275448b.mp4",
+        "poster": "",
+        "duration": 26
+      },
+      {
+        "label": "Компрессия 3 цилиндр.mp4",
+        "url": "/media/motors/m1798289858726/video/v20261226_645396ce.mp4",
+        "poster": "",
+        "duration": 32
+      },
+      {
+        "label": "Проверка гидроподъема.mp4",
+        "url": "/media/motors/m1798289858726/video/v20261226_96cfea1c.mp4",
+        "poster": "",
+        "duration": 60
+      }
+    ],
+    "specs": [
+      [
+        "Год",
+        "2008"
+      ],
+      [
+        "Состояние",
+        "б/у"
+      ],
+      [
+        "Тактность",
+        "4-тактный"
+      ],
+      [
+        "Длина ноги",
+        "S (381 мм)"
+      ],
+      [
+        "Подъем",
+        "гидравлический"
+      ],
+      [
+        "Компрессия",
+        "15/15/15"
+      ],
+      [
+        "Наработка",
+        ""
       ],
       [
         "Управление",
