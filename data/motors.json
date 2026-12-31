@@ -4273,5 +4273,95 @@
         ""
       ]
     ]
+  },
+  {
+    "id": "m1798641159",
+    "brand": "yamaha",
+    "brandLabel": "Yamaha",
+    "title": "Yamaha F25 (S), гидроподъем, пульт управления (1040641)",
+    "price": 350000,
+    "img": "/media/motors/m1798641159/photo1.jpg",
+    "photos": [
+      "/media/motors/m1798641159/photo1.jpg",
+      "/media/motors/m1798641159/photo2.jpg",
+      "/media/motors/m1798641159/photo3.jpg",
+      "/media/motors/m1798641159/photo4.jpg",
+      "/media/motors/m1798641159/photo5.jpg",
+      "/media/motors/m1798641159/photo6.jpg"
+    ],
+    "videos": [
+      {
+        "label": "Запуск двигателя.mp4",
+        "url": "/media/motors/m1798640994600/video/v20261230_8dded921.mp4",
+        "poster": "",
+        "duration": 169
+      },
+      {
+        "label": "Давление масла.mp4",
+        "url": "/media/motors/m1798640994600/video/v20261230_e07f0f8c.mp4",
+        "poster": "",
+        "duration": 59
+      },
+      {
+        "label": "Компрессия 1 цилиндр.mp4",
+        "url": "/media/motors/m1798640994600/video/v20261230_039222e5.mp4",
+        "poster": "",
+        "duration": 31
+      },
+      {
+        "label": "Компрессия 2 цилиндр.mp4",
+        "url": "/media/motors/m1798640994600/video/v20261230_1fc9ac25.mp4",
+        "poster": "",
+        "duration": 38
+      },
+      {
+        "label": "Проверка гидроподъема.mp4",
+        "url": "/media/motors/m1798640994600/video/v20261230_c5b34e64.mp4",
+        "poster": "",
+        "duration": 41
+      }
+    ],
+    "specs": [
+      [
+        "Год",
+        "2020"
+      ],
+      [
+        "Состояние",
+        "б/у"
+      ],
+      [
+        "Тактность",
+        "4-тактный"
+      ],
+      [
+        "Длина ноги",
+        "S (381 мм)"
+      ],
+      [
+        "Подъем",
+        "гидравлический"
+      ],
+      [
+        "Компрессия",
+        "15/15"
+      ],
+      [
+        "Наработка",
+        ""
+      ],
+      [
+        "Управление",
+        "дистанционное"
+      ],
+      [
+        "Комплект",
+        "пульт управления"
+      ],
+      [
+        "Возможность увеличения мощности",
+        ""
+      ]
+    ]
   }
 ]
